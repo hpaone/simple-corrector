@@ -1,0 +1,56 @@
+
+:root {
+    font-family: monospace;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    margin: 2em 2em 4em 2em;
+}
+
+div {
+    display: flex;
+    align-self: center;
+}
+
+label {
+    position: relative;
+    top: -20em;
+}
+
+label[for = input] {
+    left: 18.8em;
+}
+
+label[for = master] {
+    left: 41.9em;
+}
+
+textarea {
+    resize: none;
+    width: 300px;
+    height: 400px;
+    margin: 10px;
+}
+
+div:first-of-type {
+}
+
+div + div {
+    flex-direction: column;
+
+    button {
+	width: 8em;
+	height: 2.5em;
+	align-self: center;
+	margin: 5em;
+    }
+
+    textarea {
+	width: 400px;
+    }
+}
